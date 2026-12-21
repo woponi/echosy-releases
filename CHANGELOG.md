@@ -1,5 +1,22 @@
 # Release log
 
+## 2.4.0 — 2026-12-21
+
+- Offer recording reminders for supported desktop and browser meetings. Show the recording shortcut and dismiss the reminder after its countdown.
+- Add an option to turn off the sound when recording starts.
+- Open `.echo` sessions from Finder or the File menu. Sessions outside the workspace appear in History as copies.
+- Reduce the Apple Silicon installer by 26.2% compared with 2.3.0.
+
+Source: [800744a](https://github.com/woponi/Echosy/commit/800744a34dece6f620a4b23c6b4d3b95516c1b4f).
+
+Artifact: [Echosy_2.4.0_aarch64.dmg](https://github.com/woponi/echosy-releases/releases/download/v2.4.0/Echosy_2.4.0_aarch64.dmg), 416286564 bytes.
+
+SHA-256: `2a33c84d7b5572d7c831f94ae8eebb945c2567fbe6f13ad3fce57dcb7f10ff7c`.
+
+Validation: 24 Python regression tests, 3 meeting detection tests and the frontend production build passed. The app extracted from the final DMG passed strict signature and Gatekeeper checks. Packaged Qwen and Whisper loaded with no model error and transcribed synthetic speech. The test also verified local AI generation, a 30-minute trial, existing preferences and `.echo` import and History. The packaged document type and artwork matched the purple icons checked in Finder list view.
+
+Apple notarization: Accepted, submission `26fbc33f-29fe-4372-a664-5594bb8ed7a2`. Stapler validation passed. Apple Silicon build.
+
 ## 2.3.0 — 2026-11-28
 
 - Improve transcription recovery, filter short noise and filler-only results, and clean AI context.
